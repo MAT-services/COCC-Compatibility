@@ -24,3 +24,5 @@ The goal of CoC is to get the better player experience possible with Minecraft m
 - Material textures: Uniful https://modrinth.com/mod/uniful
 - InGame buttons: Essentials UI https://www.curseforge.com/minecraft/texture-packs/create-pipez
 - Edits, GUI elements, fancymenu contents (and some else): MAT Services
+## Website ressources
+- Minecraft-CSS for WebSite GUI: https://github.com/Jiyath5516F/Minecraft-CSS
