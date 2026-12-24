@@ -1,11 +1,9 @@
 # NEW TODO
 ## Transition process:
 
-- Check to update `Confluence: Otherworld`.
 - `Create more fluid tanks and pipes` got a fix update. To test.
 - Check to potentially enable `Create: Alerted` with the new updates.
-- Update `Sodium` and `JEI` to next version if possible.
-
+- Update `JEI` to next version if possible.
 
 # OLD TODO.
 TODO: PROGRESSION ! 
