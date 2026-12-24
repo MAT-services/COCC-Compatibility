@@ -1,6 +1,7 @@
 # NEW TODO
 ## Transition process:
 
+- Fix KubeJS server error.
 - `Create more fluid tanks and pipes` got a fix update. To test.
 - Check to potentially enable `Create: Alerted` with the new updates.
 - Update `JEI` to next version if possible.
