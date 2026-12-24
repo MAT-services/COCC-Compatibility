@@ -1,28 +1,38 @@
+# NEW TODO
+## Transition process:
+
+- Check to update `Confluence: Otherworld`.
+- `Create more fluid tanks and pipes` got a fix update. To test.
+- Check to potentially enable `Create: Alerted` with the new updates.
+- Update `Sodium` and `JEI` to next version if possible.
+
+
+# OLD TODO.
 TODO: PROGRESSION ! 
 TODO: Replace the rechiseled data folder with my new mod.
-# Avancements
+## Avancements
 - Just delete FTB after reproducting progression.
 - Odissey Quests is now aviable on NeoForge 1.21.1.
-# GUIs
+## GUIs
 - Replace the terra advancements button.
 - Add a GUI for packs. (Textures, data, shaders...)
-# Blocks
+## Blocks
 - Add the torium node.
 - Add the deepslate thorium ore.
 - Create some molten (fluxite ?) fluids.
-# Textures
+## Textures
 - Replace some materials textures by Uniful textures. 
 - Remade the textures of the items pipes.
 - Create the textures for other fluids.
-# Mods
+## Mods
 Configs: 
    - Nothing
    
 To add: 
    - Rechiseled: Builder's Delight
-# TAGS
+## TAGS
 - Modify chipped barrels tags to contraptions considere it as barrels.
-# Recipies
+## Recipies
 - DELETE THE RECIPES FOR BUILDERS DELIGHT: The mod is here now !
 - Change the recipe of Magnum Torches to use the peace candles.
 - EDIT THE CYBERSPACE RECIPES !
@@ -48,7 +58,7 @@ To add:
 - Add Heavy Core recipie (It will need A LOT of molten steel and else).
 - Check if Alex Caves do not breaks the game now. (Check to update recipies that are previously deleted due to Alex Caves crashes.)
 
-# Custom Machinery
+## Custom Machinery
 - Learn the documentation: https://frinn.gitbook.io/custom-machinery-1.21/creating-custom-machines/machine-appearance/block-appearance
 - Finish the Hardmode Melters (See if it's possible to automatly translate the recipes from the melter to the hardmode melters.)
 - Create more machines: 
@@ -56,13 +66,13 @@ To add:
     - NPC Automatic Shops
     - Dropper (Ex: beacon -> act like becon beam, black hole [! MAKE THE BLACK HOLE REMOVABLE / OBTAINABLE ! (Potentially broke it when a beacon is placed under it.)] -> act like the void, water bucket -> act like water, corrupted wash -> corrupt items)
 
-# Modular Machinery Reborn
+## Modular Machinery Reborn
 - CHECK THE DOCS: https://wikis.degrassi.es/docs
 
-# Files
+## Files
 - Delete the dual files in slideshows images.
 - Create the web places.
-# Items
+## Items
 - For rarities, try this: 
 ```js
 StartupEvents.registry('item', event => {
